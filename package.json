@@ -37,7 +37,7 @@
     "clean": "rimraf ./dist",
     "watch": "tsc --watch",
     "prepublishOnly": "npm run build",
-    "release": "standard-version"
+    "prepare": "npm run build"
   },
   "author": "bazuka5801 <bazuka5801@mail.ru> & Priyank Patel <priyank.patel@stackspace.ca>",
   "license": "MIT",
